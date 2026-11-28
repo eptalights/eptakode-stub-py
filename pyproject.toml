@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools >= 69.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eptakode"
+version = "0.0.0"
+description = "Placeholder. The Eptakode SDK is distributed privately to Eptakode members."
+readme = "README.md"
+requires-python = ">= 3.8"
+license = { text = "Proprietary" }
+authors = [ { name = "Eptalights Research" } ]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+]
+
+[project.urls]
+Homepage = "https://eptakode.com"
+
+[tool.setuptools.packages.find]
+where = ["src"]
